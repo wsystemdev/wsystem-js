@@ -1,5 +1,7 @@
 # wsystem
 
+[![npm](https://img.shields.io/npm/v/wsystem)](https://www.npmjs.com/package/wsystem)
+
 Zero-dependency JavaScript/TypeScript client for the [W System API](https://wsystem.dev): EU VAT (VIES) and EORI validation, company-register lookup, sanctions screening, KYB, and EU e-invoicing (EN 16931 / XRechnung validation, UBL creation, Peppol routing).
 
 Works in Node 18+, Deno, Bun, Cloudflare Workers and browsers (uses `fetch`). ESM and CommonJS. Types included.
